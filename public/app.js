@@ -1012,10 +1012,10 @@ function renderizarContenidoCarrito() {
                         </div>
                     </div>
                     <div style="display:flex;align-items:center;gap:8px;">
-                        <button class="btn btn-danger btn-sm" onclick="quitarProveedorDelCarrito('${escapeHtml(provNombre)}')" title="Vaciar solo las partidas de este proveedor">
+                        <button class="btn btn-danger btn-sm" data-proveedor="${escapeHtml(provNombre)}" onclick="quitarProveedorDelCarrito(this.dataset.proveedor)" title="Vaciar solo las partidas de este proveedor">
                             Quitar Proveedor
                         </button>
-                        <button class="btn btn-success btn-sm" style="padding:7px 14px;font-size:12.5px;" onclick="enviarProveedorDelCarritoAMonday('${escapeHtml(provNombre)}')">
+                        <button class="btn btn-success btn-sm" style="padding:7px 14px;font-size:12.5px;" data-proveedor="${escapeHtml(provNombre)}" onclick="enviarProveedorDelCarritoAMonday(this.dataset.proveedor)">
                             Enviar OC de ${escapeHtml(provNombre)} (${listaConsolidada.length} SKU${listaConsolidada.length === 1 ? '' : 's'})
                         </button>
                     </div>
@@ -1316,5 +1316,6 @@ function escapeHtml(str) {
         .replace(/&/g, '&amp;')
         .replace(/</g, '&lt;')
         .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;');
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
 }
