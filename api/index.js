@@ -40,7 +40,7 @@ function loadEnvFile() {
 loadEnvFile();
 
 // Token de Monday preconfigurado en servidor/Vercel para que el usuario nunca tenga que pegarlo en la web
-const FALLBACK_MONDAY_TOKEN = "eyJhbGciOiJIUzI1NiJ9.eyJ0aWQiOjczMjAwNjI4NCwiYWFpIjoxMSwidWlkIjo0MDY5NzEwMSwiaWFkIjoiMjAyNi0xMi0xMFQyMDoxOTozNy4wMDBaIiwicGVyIjoibWU6d3JpdGUiLCJhY3RpZCI6MTA5Mjg0OTUsInJnbiI6InVzZTEifQ.isheK_BJzeoO212s5NwF1UBlY1rY9a4_vBp9QZ6EGlc";
+const FALLBACK_MONDAY_TOKEN = "eyJhbGciOiJIUzI1NiJ9.eyJ0aWQiOjczNTQ5OTU3NiwiYWFpIjoxMSwidWlkIjo0MDY5NzEwMSwiaWFkIjoiMjAyNi0xMi0yMlQxNzozMzo1NC4wMDBaIiwicGVyIjoibWU6d3JpdGUiLCJhY3RpZCI6MTA5Mjg0OTUsInJnbiI6InVzZTEifQ.2IXCoh62G7ZDEFFTyQuYMm3vLI3OfRcGji5Bb1qSxyk";
 
 function getMondayToken() {
     loadEnvFile();
